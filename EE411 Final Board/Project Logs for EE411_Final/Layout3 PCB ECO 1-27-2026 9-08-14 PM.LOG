@@ -1,0 +1,16 @@
+Change Component Footprint: Designator=R4 Old Footprint=0805_RES New Footprint=0603_RES
+Change component parameters: Designator = "R2" ("R2"); Footprint = "0603_RES"; UniqueID = "\KAYIZHOG" ("\KAYIZHOG")
+Change component parameters (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R3" ("R3"); Footprint = "0603_RES"; UniqueID = "\GHJGZXTW" ("\GHJGZXTW")
+Change component parameters (AddParameter): Name = "Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "600"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=EE411_Final_2 Member=Component C1 Capacitor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component C3 865080343009
+Added Member To Class: ClassName=EE411_Final_2 Member=Component C4 Capacitor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component C5 Capacitor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component C6 Capacitor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component C8 Capacitor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component R2 Resistor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component R4 Resistor
+Added Member To Class: ClassName=EE411_Final_2 Member=Component R9 Resistor

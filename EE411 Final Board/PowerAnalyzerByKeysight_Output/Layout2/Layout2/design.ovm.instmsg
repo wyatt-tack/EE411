@@ -1,0 +1,14 @@
+InstanceList size is 4
+Found 2 instances, missed 6 instances (probably disabled in simulation), 3 instances overlapped with other pins or instances
+
+1000000	L1	Not found,growthperc=0,findBufferLength=0,preferential=1, layerIds=[1], stackIds=[1], position= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535), inputPosition= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535)
+1000001	U1	Found,growthperc=0,findBufferLength=125,preferential=1, layerIds=[1], stackIds=[1], position= (0.0312838,0.00675,0.0015)-(0.0357161,0.00875,0.001535), inputPosition= (0.0312838,0.00675,0.0015)-(0.0357161,0.00875,0.001535)
+1000001	U1	Overlapped with 2,growthperc=0,findBufferLength=125,preferential=1, layerIds=[1], stackIds=[1], position= (0.0312838,0.00675,0.0015)-(0.0357161,0.00875,0.001535), inputPosition= (0.0312838,0.00675,0.0015)-(0.0357161,0.00875,0.001535)
+1000002	J2	Found,growthperc=0,findBufferLength=128,preferential=1, layerIds=[1], stackIds=[1], position= (0.05954,0.006,0.0015)-(0.06225,0.01914,0.001535), inputPosition= (0.05954,0.006,0.0015)-(0.06225,0.01914,0.001535)
+1000002	J2	Overlapped with 4,growthperc=0,findBufferLength=128,preferential=1, layerIds=[1], stackIds=[1], position= (0.05954,0.006,0.0015)-(0.06225,0.01914,0.001535), inputPosition= (0.05954,0.006,0.0015)-(0.06225,0.01914,0.001535)
+1000003	J1	Overlapped with 5,growthperc=0,findBufferLength=6,preferential=1, layerIds=[1], stackIds=[1], position= (0.0125,0.0065,0.0015)-(0.0125,0.0065,0.001535), inputPosition= (0.0125,0.0065,0.0015)-(0.0125,0.0065,0.001535)
+1000000	L1	Not found,growthperc=0.01,findBufferLength=0,preferential=1, layerIds=[1], stackIds=[1], position= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535), inputPosition= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535)
+1000000	L1	Not found,growthperc=0.05,findBufferLength=0,preferential=1, layerIds=[1], stackIds=[1], position= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535), inputPosition= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535)
+1000000	L1	Not found,growthperc=0.1,findBufferLength=0,preferential=1, layerIds=[1], stackIds=[1], position= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535), inputPosition= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535)
+1000000	L1	Not found,growthperc=0.2,findBufferLength=0,preferential=1, layerIds=[1], stackIds=[1], position= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535), inputPosition= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535)
+1000000	L1	Not found,growthperc=0.5,findBufferLength=0,preferential=1, layerIds=[1], stackIds=[1], position= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535), inputPosition= (0.0420089,0.00775,0.0015)-(0.0519911,0.00775,0.001535)

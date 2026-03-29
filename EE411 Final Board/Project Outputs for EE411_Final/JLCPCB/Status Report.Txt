@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [Layout3.PcbDoc]
+   Generated File[Layout3-Plated.TXT]
+   Generated File[Layout3-NonPlated.TXT]
+   Generated File[Layout3.LDP]
+   Generated File[Layout3.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 6:36:07 PM On 1/31/2026

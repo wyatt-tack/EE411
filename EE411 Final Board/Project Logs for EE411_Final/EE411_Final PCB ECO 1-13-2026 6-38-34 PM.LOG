@@ -1,0 +1,10 @@
+Change Component Designator: OldDesignator=GND NewDesignator=J3
+Change Component Designator: OldDesignator=GND NewDesignator=TP3
+Change Component Designator: OldDesignator=SW NewDesignator=TP1
+Change Component Designator: OldDesignator=USB NewDesignator=J2
+Change Component Designator: OldDesignator=Vin NewDesignator=J1
+Change Component Designator: OldDesignator=Vo NewDesignator=TP2
+Change Component Description : Designator=TP3 Old Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red New Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red | Keystone Electronics 5006/5005
+Change Component Description : Designator=TP1 Old Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red New Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red | Keystone Electronics 5006/5005
+Change Component Description : Designator=TP2 Old Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red New Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red | Keystone Electronics 5006/5005
+Added Member To Class: ClassName=EE411_Final Member=Component J3 108-0740-001

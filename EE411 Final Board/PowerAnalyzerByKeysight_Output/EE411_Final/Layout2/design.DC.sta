@@ -1,0 +1,135 @@
+CITIFILE A.01.01
+# File generated on Tue Jan 20 12:57:27 2026
+
+NAME Resources File
+
+VAR Index MAG 17
+
+DATA DeltaTime RI
+DATA DeltaMemory RI
+DATA Time RI
+DATA Memory RI
+
+VAR_LIST_BEGIN
+  0
+  1
+  2
+  3
+  4
+  5
+  6
+  7
+  8
+  9
+  10
+  11
+  12
+  13
+  14
+  15
+  16
+VAR_LIST_END
+
+# DeltaTime [s]
+BEGIN
+  0.0007942, 0.0
+  0.2108254, 0.0
+  0.0017781, 0.0
+  0.000104, 0.0
+  0.0270223, 0.0
+  0.09249979999999999, 0.0
+  0.0019728, 0.0
+  0.0007869, 0.0
+  0.3653682, 0.0
+  0.3603973, 0.0
+  0.1602149, 0.0
+  0.5882419, 0.0
+  0.0004182, 0.0
+  0.0005097999999999999, 0.0
+  0.0944974, 0.0
+  0.2604596, 0.0
+  0.007349199999999999, 0.0
+END
+
+# DeltaMemory [MB]
+BEGIN
+  0.390625, 0.0
+  51.921875, 0.0
+  0, 0.0
+  0, 0.0
+  0, 0.0
+  16.15625, 0.0
+  1.109375, 0.0
+  1.66796875, 0.0
+  9.33203125, 0.0
+  46.78515625, 0.0
+  0.01171875, 0.0
+  0, 0.0
+  0, 0.0
+  0, 0.0
+  0, 0.0
+  13.40234375, 0.0
+  0, 0.0
+END
+
+# Time [s]
+BEGIN
+  0.0007942, 0.0
+  0.2116196, 0.0
+  0.2133977, 0.0
+  0.2135017, 0.0
+  0.240524, 0.0
+  0.3330238, 0.0
+  0.3349966, 0.0
+  0.3357835, 0.0
+  0.7011516999999999, 0.0
+  1.061549, 0.0
+  1.2217639, 0.0
+  1.8100058, 0.0
+  1.810424, 0.0
+  1.8109338, 0.0
+  1.9054312, 0.0
+  2.1658908, 0.0
+  2.17324, 0.0
+END
+
+# Memory [MB]
+BEGIN
+  0.390625, 0.0
+  52.3125, 0.0
+  52.3125, 0.0
+  52.3125, 0.0
+  52.3125, 0.0
+  68.46875, 0.0
+  69.578125, 0.0
+  71.24609375, 0.0
+  80.578125, 0.0
+  127.36328125, 0.0
+  127.375, 0.0
+  127.375, 0.0
+  127.375, 0.0
+  127.375, 0.0
+  127.375, 0.0
+  140.77734375, 0.0
+  140.77734375, 0.0
+END
+
+# DeltaTag
+# Index[0] Creating the options
+# Index[1] Creating the layout
+# Index[2] Creating the stimulus
+# Index[3] Extracting the connectivity
+# Index[4] Extracting the substrate
+# Index[5] Creating electric network
+# Index[6] Loading the electric network
+# Index[7] Creating the electric matrix
+# Index[8] Loading the electric matrix
+# Index[9] Solving the electric matrix
+# Index[10] Storing the voltage data
+# Index[11] Output electric data to file
+# Index[12] Loading the electric network
+# Index[13] Creating the electric matrix
+# Index[14] Loading the electric matrix
+# Index[15] Solving the electric matrix
+# Index[16] Output electric model to file
+

@@ -1,0 +1,51 @@
+Started on Wed Jan 14 21:46:07 2026
+
+emprvem: v1.0.0
+Invoking vmesh...
+FEM_VMESH v2.152.55
+Generating DC mesh
+Building Model
+
+
+
+ Checking face descriptors
+ Checking face descriptors
+Generated: 
+  29146 mesh elements
+
+Invoking VemEngine...
+
+Starting the DC solver at Wed Jan 14 21:46:09 2026
+Creating the DC design
+..parsing the options file 
+..using NUMBER_OF_PROCESSORS = 8
+..parsing the layout file 
+..parsing the stimulus file 
+..extracting the connectivity 
+..extracting the substrate 
+Initializing electric analysis
+Electric analysis
+..loading the electric component models
+..electric matrix size: 40030
+..loading the electric matrix equation
+..solving the electric matrix equation
+.........|.........|.........|.........|
+..max voltage: 19.9995
+..writing the output files
+Electric N-port analysis
+..number of ports: 6
+..loading the electric component models
+..electric matrix size: 40030
+..loading the electric matrix equation
+..solving the electric matrix equation
+.........|.........|.........|.........|
+..writing the model file
+DC solver resources
+..elapsed time: 1.1 s
+..user time: 4.3 s
+..physical memory: 82 MB
+..virtual memory: 173 MB
+
+Finished on Wed Jan 14 21:46:10 2026
+
+Total Elapsed Time : 2.36711s

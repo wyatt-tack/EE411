@@ -1,0 +1,32 @@
+
+Starting the DC solver at Tue Jan 20 12:57:25 2026
+Creating the DC design
+..parsing the options file 
+..using NUMBER_OF_PROCESSORS = 8
+..parsing the layout file 
+..parsing the stimulus file 
+..extracting the connectivity 
+..extracting the substrate 
+Initializing electric analysis
+Electric analysis
+..loading the electric component models
+..electric matrix size: 71356
+..loading the electric matrix equation
+..solving the electric matrix equation
+.........|.........|.........|.........|
+..max voltage: 19.9995
+..writing the output files
+Electric N-port analysis
+..number of ports: 6
+..loading the electric component models
+..electric matrix size: 71356
+..loading the electric matrix equation
+..solving the electric matrix equation
+.........|.........|.........|.........|
+..writing the model file
+DC solver resources
+..elapsed time: 2.2 s
+..user time: 6.0 s
+..physical memory: 140 MB
+..virtual memory: 239 MB
+

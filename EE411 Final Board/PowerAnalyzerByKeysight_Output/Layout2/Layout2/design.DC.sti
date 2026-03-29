@@ -1,0 +1,45 @@
+StiFile 1.2
+# File generated on Wed Jan 14 21:46:09 2026
+
+Electric 1:
+  name: "L1"
+  voltage: 4.99798
+  current: -2
+  pluspin: 1  voltage: 4.99798  current: -2  name: "L1-1"
+  minpin: 0  voltage: 0  current: 2  name: "L1.min"
+
+Electric 2:
+  name: "J2"
+  voltage: 4.99646
+  current: 2
+  pluspin: 3  voltage: 4.99646  current: 2  name: "J2-1"
+  minpin: 0  voltage: 0  current: -2  name: "J2.min"
+
+Electric 3:
+  name: "J1"
+  voltage: 19.9995
+  current: -0.50002
+  pluspin: 5  voltage: 19.9995  current: -0.50002  name: "J1-1"
+  minpin: 0  voltage: 0  current: 0.50002  name: "J1.min"
+
+Electric 4:
+  name: "U1"
+  voltage: 19.9977
+  current: 0.50002
+  pluspin: 6  voltage: 19.9977  current: 0.50002  name: "U1-9"
+  minpin: 0  voltage: 0  current: -0.50002  name: "U1.min"
+
+Electric 5:
+  name: "U1"
+  voltage: 19.998
+  current: -2.00002
+  pluspin: 7  voltage: 19.998  current: -2.00002  name: "U1-2"
+  minpin: 0  voltage: 0  current: 2.00002  name: "U1.min"
+
+Electric 6:
+  name: "L1"
+  voltage: 19.9941
+  current: 2.00002
+  pluspin: 8  voltage: 19.9941  current: 2.00002  name: "L1-2"
+  minpin: 0  voltage: 0  current: -2.00002  name: "L1.min"
+

@@ -1,0 +1,32 @@
+* source EE411
+D_D1         N01203 N01196 Dbreak 
+X_S1    VPULSE1 0 N01196 N01427 SCHEMATIC1_S1 
+V_V1         N01203 0 {150/2}
+D_D2         N01427 N01203 Dbreak 
+V_V2         0 N01541 {150/2}
+D_D4         N01541 N01427 Dbreak 
+X_S2    VPULSE2 0 N01395 N01541 SCHEMATIC1_S2 
+D_D3         N01427 N01395 Dbreak 
+V_V3         VPULSE1 0  
++PULSE 0 1 0 1n 1n {Pulsewidth} {Period}
+V_V4         VPULSE2 0  
++PULSE 0 1 {TDLY} 1n 1n {Pulsewidth} {Period}
+C_C1         N03177 N03309  15n  TC=0,0 
+L_L1         N01427 N03177  75uH  
+C_C2         N03297 N03285  50u  TC=0,0 
+R_R2         N03297 N03285  10m TC=0,0 
+D_D5         N03309 N03285 Dbreak 
+D_D6         N03297 N03309 Dbreak 
+D_D7         N03297 0 Dbreak 
+D_D8         0 N03285 Dbreak 
+.PARAM  period=10u pulsewidth=3.75u tdly={period/2}
+
+.subckt SCHEMATIC1_S1 1 2 3 4  
+S_S1         3 4 1 2 Sbreak
+RS_S1         1 2 1G
+.ends SCHEMATIC1_S1
+
+.subckt SCHEMATIC1_S2 1 2 3 4  
+S_S2         3 4 1 2 Sbreak
+RS_S2         1 2 1G
+.ends SCHEMATIC1_S2

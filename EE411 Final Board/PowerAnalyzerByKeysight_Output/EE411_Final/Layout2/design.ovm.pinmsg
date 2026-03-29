@@ -1,0 +1,11 @@
+PinList size is 8
+Found 8 pins, 0 pins overlapped
+
+1	L1-1	Found,growthperc=0,findBufferLength=1005,preferential=1, layerId=1, stackId=1, position= (0.033,0.0262322,0.0015175), inputPosition= (0.033,0.0262322,0.001535), area= 8.39867e-06
+8	L1-2	Found,growthperc=0,findBufferLength=1005,preferential=1, layerId=1, stackId=1, position= (0.033,0.01625,0.0015175), inputPosition= (0.033,0.01625,0.001535), area= 8.83528e-06
+2	U1-11	Found,growthperc=0,findBufferLength=60,preferential=1, layerId=1, stackId=1, position= (0.02125,0.01625,0.0015175), inputPosition= (0.02125,0.01625,0.001535), area= 7.68854e-07
+6	U1-9	Found,growthperc=0,findBufferLength=72,preferential=1, layerId=1, stackId=1, position= (0.0190338,0.01575,0.0015175), inputPosition= (0.0190338,0.01575,0.001535), area= 2.71233e-07
+7	U1-2	Found,growthperc=0,findBufferLength=72,preferential=1, layerId=1, stackId=1, position= (0.0234661,0.01575,0.0015175), inputPosition= (0.0234661,0.01575,0.001535), area= 2.4907e-07
+3	J2-1	Found,growthperc=0,findBufferLength=110,preferential=1, layerId=1, stackId=1, position= (0.0132862,0.02325,0.0015175), inputPosition= (0.0132862,0.02325,0.001535), area= 7.50767e-07
+4	J2-4	Found,growthperc=0,findBufferLength=62,preferential=1, layerId=1, stackId=1, position= (0.0132862,0.01625,0.0015175), inputPosition= (0.0132862,0.01625,0.001535), area= 1.76041e-06
+5	J1-1	Found,growthperc=0,findBufferLength=6,preferential=1, layerId=1, stackId=1, position= (0.01248,0.00625,0.0015175), inputPosition= (0.01248,0.00625,0.001535), area= 1.48557e-12

@@ -1,0 +1,15 @@
+Change Component Description : Designator=TP1 Old Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red New Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red | Keystone Electronics 5006/5005
+Change Component Description : Designator=TP2 Old Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red New Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red | Keystone Electronics 5006/5005
+Change Component Description : Designator=TP3 Old Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red New Description=Test Point Compact THM PC .350 L .125 OD Heat Resistant Nylon 46 Black/Red | Keystone Electronics 5006/5005
+Change component parameters: Designator = "C4" ("C4"); Footprint = "0603_CAP"; UniqueID = "\IOPEMJDF" ("\IOPEMJDF")
+Change component parameters (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10p"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C6" ("C6"); Footprint = "0603_CAP"; UniqueID = "\MICZNCPE" ("\MICZNCPE")
+Change component parameters (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10000p"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"

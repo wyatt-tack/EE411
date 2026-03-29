@@ -1,0 +1,34 @@
+Generating Mesh	2.12749
+Generating Mesh\Assigning Materials 	0.0083623
+Generating Mesh\Reading Design 	0.0405472
+Generating Mesh\Reading Design \Reading Design	0.0309643
+Generating Mesh\Reading Design \Reading Design\Do Smart Slicing	0.002754
+Generating Mesh\Reading Design \Reading Design\Simplifying Design	0.0210015
+Generating Mesh\Refining Surface Mesh	1.72681
+Generating Mesh\Refining Surface Mesh\Checking via	0.0003577
+Generating Mesh\Refining Surface Mesh\Convert Local Mesh to Global Mesh	0.0656069
+Generating Mesh\Refining Surface Mesh\Detecting Connectivity Problems	0.0171034
+Generating Mesh\Refining Surface Mesh\Insert pins MT	0.633821
+Generating Mesh\Refining Surface Mesh\Locating Pins	0.163168
+Generating Mesh\Refining Surface Mesh\Locating Pins\Locating instances on layers	0.140261
+Generating Mesh\Refining Surface Mesh\Locating Pins\Locating pins on layers	0.0228871
+Generating Mesh\Refining Surface Mesh\Looking for Electrically Isolated Patches 	0.0369768
+Generating Mesh\Refining Surface Mesh\Mark electrical interconnects	0.0386268
+Generating Mesh\Refining Surface Mesh\Marking Degenerate Elements	0.0119435
+Generating Mesh\Refining Surface Mesh\Marking Vias	0.247966
+Generating Mesh\Refining Surface Mesh\Marking thickness for non-circular vias	0.0007382
+Generating Mesh\Refining Surface Mesh\Pruning Surface Mesh 	0.05364
+Generating Mesh\Refining Surface Mesh\Recovering surface attributes 	0.0027666
+Generating Mesh\Refining Surface Mesh\Writing ASCII surface mesh file 	0.40838
+Generating Mesh\Refining Surface Mesh\Writing BINARY surface mesh file 	0.0284262
+Generating Mesh\SurfaceMesher	0.346764
+Generating Mesh\SurfaceMesher\Generating surface mesh 	0.346212
+Generating Mesh\SurfaceMesher\Generating surface mesh \Checking surface mesh consistency	0.0017937
+Generating Mesh\SurfaceMesher\Generating surface mesh \Computing Aabbs	0.0001036
+Generating Mesh\SurfaceMesher\Generating surface mesh \Convert Global Mesh into Local Meshes	0.00518
+Generating Mesh\SurfaceMesher\Generating surface mesh \Convert Global Mesh into Local Meshes\Stabilizing mesh	1.39e-05
+Generating Mesh\SurfaceMesher\Generating surface mesh \Faceting	0.338772
+Generating Mesh\SurfaceMesher\Generating surface mesh \Faceting\1D faceting	0.0620022
+Generating Mesh\SurfaceMesher\Generating surface mesh \Faceting\1D faceting\1D meshing	0.0614959
+Generating Mesh\SurfaceMesher\Generating surface mesh \Faceting\2D faceting	0.276501
+Generating Mesh\SurfaceMesher\Generating surface mesh \Faceting\2D faceting\2D meshing	0.276496

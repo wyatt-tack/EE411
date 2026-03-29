@@ -1,0 +1,55 @@
+Change Component Footprint: Designator=C? Old Footprint=0603_CAP New Footprint=1210_CAP
+Change Component Designator: OldDesignator=C? NewDesignator=C1
+Change Component Designator: OldDesignator=C? NewDesignator=C2
+Change Component Designator: OldDesignator=C? NewDesignator=C3
+Change Component Designator: OldDesignator=C? NewDesignator=C4
+Change Component Designator: OldDesignator=C? NewDesignator=C5
+Change Component Designator: OldDesignator=C? NewDesignator=C6
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=J? NewDesignator=J2
+Change Component Designator: OldDesignator=J? NewDesignator=J3
+Change Component Designator: OldDesignator=L? NewDesignator=L1
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=TP? NewDesignator=TP1
+Change Component Designator: OldDesignator=TP? NewDesignator=TP2
+Change Component Designator: OldDesignator=TP? NewDesignator=TP3
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Change Component Description : Designator=C2 Old Description= New Description=4.7 µF ±10% 50V Ceramic Capacitor X5R 1206 (3216 Metric)
+Change Component Description : Designator=C3 Old Description= New Description=47 µF ±20% 16V Ceramic Capacitor X5R 1206 (3216 Metric)
+Change component parameters: Designator = "C?" ("C?"); Footprint = "0603_CAP"; UniqueID = "\XLSMXUBF" ("\XLSMXUBF")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "New link"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/murata-electronics/GRM319R61H475KA12D/6606013"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ESR"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Percent Tolerance"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7u"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage"; Value = "50V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=SW Pin=L1-2
+Added Pin To Net: NetName=SW Pin=U1-2
+Change Net Name : Old Net Name=NetC?_1 New Net Name=NetC1_1
+Change Net Name : Old Net Name=NetC?_2 New Net Name=NetC4_2
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR1_1
+Change Net Name : Old Net Name=NetR?_2 New Net Name=NetR3_2
+Added Pin To Net: NetName=NetC5_2 Pin=C5-2
+Added Pin To Net: NetName=NetC5_2 Pin=U1-3
+Added Net: Name=NetC5_2
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=U1-7
+Added Net: Name=NetC6_2
+Added Member To Class: ClassName=EE411_Final Member=Component C1 Capacitor
+Added Member To Class: ClassName=EE411_Final Member=Component C2 Capacitor
+Added Member To Class: ClassName=EE411_Final Member=Component C3 Capacitor
+Added Member To Class: ClassName=EE411_Final Member=Component C4 Capacitor
+Added Member To Class: ClassName=EE411_Final Member=Component C5 Capacitor
+Added Member To Class: ClassName=EE411_Final Member=Component J2 USB-A1HSW6
+Added Member To Class: ClassName=EE411_Final Member=Component J3 108-0740-001
+Added Member To Class: ClassName=EE411_Final Member=Component R2 Resistor
+Added Member To Class: ClassName=EE411_Final Member=Component R3 Resistor
+Added Member To Class: ClassName=EE411_Final Member=Component R4 Resistor
+Added Member To Class: ClassName=EE411_Final Member=Component R5 Resistor
+Added Member To Class: ClassName=EE411_Final Member=Component TP2 5006/5005
+Added Member To Class: ClassName=EE411_Final Member=Component TP3 5006/5005
